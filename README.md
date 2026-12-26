@@ -89,6 +89,10 @@ python tools/build.py english.nds
 
 [EDITING.md](EDITING.md) explains where everything is and how long a line may be.
 
+## License
+
+The tools (`setup.py` and the scripts in `tools/`) are free to use, change and share under the [MIT License](LICENSE). It does not cover the game, its story, characters, logo and artwork, or the Illusia Translations logo.
+
 ## Legal
 
 This is an unofficial fan project, not affiliated with or endorsed by Vanillaware or dimple entertainment. The game, its characters, its logo and the artwork in the screenshots belong to their owners. Please don't sell the patch, and don't share patched ROMs.
