@@ -1,0 +1,148 @@
+﻿No	Group	File	Part	Japanese	English	Room in pixels	Where	Priority	Note
+1	button	gui_cell_parts01	135-143	買う	Buy	32x16 (button 96)	menus	needed	one label for all states of the button
+2	button	gui_cell_parts01	144-152	写真を売る	Sell Photos	48x16 (button 96)	menus	needed	one label for all states of the button
+3	button	gui_cell_parts01	153-161	話をする	Talk	48x16 (button 96)	menus	needed	one label for all states of the button
+4	button	gui_cell_parts01	162-170	やめる	Leave	48x16 (button 96)	menus	needed	one label for all states of the button
+5	button	gui_cell_parts01	171-179	戻る	Back	32x16 (button 96)	menus	needed	one label for all states of the button
+6	button	gui_cell_parts01	180-188	キャンセル	Cancel	48x16 (button 96)	menus	needed	one label for all states of the button
+7	button	gui_cell_parts01	189-197	決定	OK	32x16 (button 96)	menus	needed	one label for all states of the button
+8	button	gui_cell_parts01	198-206	購入	Purchase	32x16 (button 96)	menus	needed	one label for all states of the button
+9	button	gui_cell_parts01	207-215	設置	Place	32x16 (button 96)	menus	needed	one label for all states of the button
+10	button	gui_cell_parts01	216-224	撤去	Remove	32x16 (button 96)	menus	needed	one label for all states of the button
+11	button	gui_cell_parts01	225-233	変更	Change	32x16 (button 96)	menus	needed	one label for all states of the button
+12	button	gui_cell_parts01	234-242	家具	Furniture	32x16 (button 96)	menus	needed	one label for all states of the button
+13	button	gui_cell_parts01	243-251	遊具	Playground	32x16 (button 96)	menus	needed	one label for all states of the button
+14	button	gui_cell_parts01	252-260	リフォーム	Remodel	48x16 (button 96)	menus	needed	one label for all states of the button
+15	button	gui_cell_parts01	261-269	アイテム	Items	48x16 (button 96)	menus	needed	one label for all states of the button
+16	button	gui_cell_parts01	270-278	食べ物	Food	48x16 (button 96)	menus	needed	one label for all states of the button
+17	button	gui_cell_parts01	279-287	飲み物	Drinks	48x16 (button 96)	menus	needed	one label for all states of the button
+18	button	gui_cell_parts01	288-296	写真	Photos	32x16 (button 96)	menus	needed	one label for all states of the button
+19	button	gui_cell_parts01	297-305	過去リスト	History	48x16 (button 96)	menus	needed	one label for all states of the button
+20	button	gui_cell_parts01	306-314	おけいこ	Lessons	48x16 (button 96)	menus	needed	one label for all states of the button
+21	button	gui_cell_parts01	315-323	くまたんショー	Kuma-tan Show	64x16 (button 96)	menus	needed	one label for all states of the button
+22	button	gui_cell_parts01	324-332	はい	Yes	32x16 (button 96)	menus	needed	one label for all states of the button
+23	button	gui_cell_parts01	333-341	いいえ	No	48x16 (button 96)	menus	needed	one label for all states of the button
+24	button	gui_cell_parts01	342-350	おけいこ道具	Props	64x16 (button 96)	menus	needed	one label for all states of the button
+25	button	gui_cell_parts01	351-359	チュートリアル	Tutorial	64x16 (button 96)	menus	needed	one label for all states of the button
+26	button	gui_cell_parts01	360-368	イメチェン	Makeover	48x16 (button 96)	menus	needed	one label for all states of the button
+27	button	gui_cell_parts01	369-377	登録	Set	32x16 (button 96)	menus	needed	one label for all states of the button
+28	message	gui_cell_parts01	22-26	購入しました	Bought!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+29	message	gui_cell_parts01	27-31	売却しました	Sold!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+30	message	gui_cell_parts01	32-36	設置しました	Placed!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+31	message	gui_cell_parts01	37-41	撤去しました	Removed!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+32	message	gui_cell_parts01	42-46	交換しました	Swapped!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+33	message	gui_cell_parts01	47-51	変更しました	Changed!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+34	message	gui_cell_parts01	52-56	消去しました	Deleted!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+35	message	gui_cell_parts01	57-61	セーブしました	Saved!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+36	message	gui_cell_parts01	62-66	登録しました	Set!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+37	message	gui_cell_parts01	67-71	外しました	Taken off!	64x16 (banner 128)	after an action	needed	first word is its own sprite, しました is shared
+38	tag	gui_cell_parts01	72	売り切れ	Sold Out	64x32	item lists	needed	slanted stamp
+39	tag	gui_cell_parts01	74	設置中	Placed	64x16	item lists	needed	
+40	tag	gui_cell_parts01	76	使用中	In Use	64x16	item lists	needed	
+41	tag	gui_cell_parts01	77	コンプリート!	Complete!	64x16	item lists	needed	
+42	tag	gui_cell_parts01	78	フリープレイ!	Free Play!	64x16	item lists	needed	
+43	tag	gui_cell_parts01	79	おけいこ	Lesson	64x16	item lists	needed	
+44	tag	gui_cell_parts01	80	くまたんショー	Show	64x16	item lists	needed	
+45	tag	gui_cell_parts01	81	キープ	Keep	64x16	item lists	needed	
+46	tag	gui_cell_parts01	82	貧乏	Shabby	64x16	item lists	needed	furniture style, see glossary.tsv
+47	tag	gui_cell_parts01	83	洋風	Western	64x16	item lists	needed	furniture style
+48	tag	gui_cell_parts01	84	和風	Japanese	64x16	item lists	needed	furniture style
+49	tag	gui_cell_parts01	85	ファンシー	Cute	64x16	item lists	needed	furniture style, see glossary.tsv
+50	tag	gui_cell_parts01	86	高級	Luxury	64x16	item lists	needed	furniture style
+51	tag	gui_cell_parts01	87	民族	Folk	64x16	item lists	needed	furniture style, see glossary.tsv
+52	tag	gui_cell_parts01	88	未来	Future	64x16	item lists	needed	furniture style
+53	status	gui_cell_parts01	89	所持数	Owned	48x16	status screen	needed	shop, purchase
+54	status	gui_cell_parts01	90	うれしい	Thrilled	48x16	status screen	needed	mood
+55	status	gui_cell_parts01	91	たのしい	Happy	48x16	status screen	needed	mood
+56	status	gui_cell_parts01	92	かなしい	Sad	48x16	status screen	needed	mood
+57	status	gui_cell_parts01	93	やるきなし	Listless	48x16	status screen	needed	mood
+58	status	gui_cell_parts01	94	いかり	Angry	48x16	status screen	needed	mood
+59	status	gui_cell_parts01	95	びみょう	Meh	48x16	status screen	needed	mood
+60	status	gui_cell_parts01	96	いっぱい	Stuffed	48x16	status screen	needed	hunger
+61	status	gui_cell_parts01	97	まんぞく	Full	48x16	status screen	needed	hunger
+62	status	gui_cell_parts01	98	ふつう	Normal	48x16	status screen	needed	hunger
+63	status	gui_cell_parts01	99	すいた…	Hungry	48x16	status screen	needed	hunger
+64	status	gui_cell_parts01	100	はらぺこ	Starving	48x16	status screen	needed	hunger
+65	status	gui_cell_parts01	101	とてもすき	Loves	48x16	status screen	needed	feeling for the keeper
+66	status	gui_cell_parts01	102	すき	Likes	32x16	status screen	needed	feeling for the keeper
+67	status	gui_cell_parts01	103	まぁまぁ	So-so	48x16	status screen	needed	feeling for the keeper
+68	status	gui_cell_parts01	104	きらい	Dislikes	48x16	status screen	needed	feeling for the keeper
+69	status	gui_cell_parts01	105	だいきらい	Hates	48x16	status screen	needed	feeling for the keeper
+70	status	gui_cell_parts01	106	なまいき	Bratty	48x16	status screen	needed	mood: cheeky and disobedient
+71	status	gui_cell_parts01	107	どんぞこ	The Pits	48x16	status screen	needed	mood: "at rock bottom"
+72	status	gui_cell_parts01	119	円	¥	8x8	everywhere with money	needed	decided 2026-12-25: ¥1200 instead of 1200円, sign in front of the number
+73	status	gui_cell_parts01	5	今の気分	Mood	48x16	status screen	needed	row titles
+74	status	gui_cell_parts01	5	空腹度	Hunger	48x16	status screen	needed	row titles
+75	status	gui_cell_parts01	5	飼育員さん	Keeper	48x16	status screen	needed	row titles
+76	profile	gui_cell_parts01	7	名前	Name	48x16	profile screen	needed	row titles; 利き手 = left- or right-handed
+77	profile	gui_cell_parts01	7	性別	Gender	48x16	profile screen	needed	row titles; 利き手 = left- or right-handed
+78	profile	gui_cell_parts01	7	たん生日	Birthday	48x16	profile screen	needed	row titles; 利き手 = left- or right-handed
+79	profile	gui_cell_parts01	7	称号	Title	48x16	profile screen	needed	row titles; 利き手 = left- or right-handed
+80	profile	gui_cell_parts01	7	利き手	Hand	48x16	profile screen	needed	row titles; 利き手 = left- or right-handed
+81	logo	gui_cell_parts01	0, 2	くまたんち	-	80x32	loading screen	leave	decided 2026-12-25: the logo stays Japanese
+82	profile	gui_cell_panel01	4	性別	Gender	16-48x16	profile and options	needed	
+83	profile	gui_cell_panel01	4	たん生日	Birthday	16-48x16	profile and options	needed	
+84	profile	gui_cell_panel01	4	月	/	16-48x16	profile and options	needed	after the month: could become a slash
+85	profile	gui_cell_panel01	4	日		16-48x16	profile and options	needed	after the day: could be left out
+86	profile	gui_cell_panel01	5	ドラマ画面	Drama Screen	16-48x16	profile and options	needed	which screen shows the scenes
+87	profile	gui_cell_panel01	5	オーディオ	Audio	16-48x16	profile and options	needed	
+88	main menu	gui_cell_mainmenu01	1-6	セーブ	Save	48x16	home screen	needed	blue letters on the round icon
+89	main menu	gui_cell_mainmenu01	7-12	アルバム	Album	48x16	home screen	needed	blue letters on the round icon; the book itself also says アルバム
+90	main menu	gui_cell_mainmenu01	13-18	お買い物	Shop	48x16	home screen	needed	blue letters on the round icon
+91	main menu	gui_cell_mainmenu01	19-24	おけいこ	Lessons	48x16	home screen	needed	blue letters on the round icon
+92	main menu	gui_cell_mainmenu01	25-30	ふれあう	Play	48x16	home screen	needed	blue letters on the round icon
+93	scene heading	gui_cell_drama01	1	プロローグ	Prologue	128x16	top screen during scenes	needed	names as in glossary.tsv
+94	scene heading	gui_cell_drama01	2	エピローグ	Epilogue	128x16	top screen during scenes	needed	names as in glossary.tsv
+95	scene heading	gui_cell_drama01	3	くまたん と らびたん	Kuma-tan & Rabi-tan	208x16	top screen during scenes	needed	names as in glossary.tsv
+96	scene heading	gui_cell_drama01	4	くまたん と ねこくん	Kuma-tan & Neko-kun	208x16	top screen during scenes	needed	names as in glossary.tsv
+97	scene heading	gui_cell_drama01	5	くまたん と とらのおねえさん	Kuma-tan & Tora-oneesan	240x16	top screen during scenes	needed	names as in glossary.tsv
+98	scene heading	gui_cell_drama01	6	くまたん と うしのおねえさん	Kuma-tan & Ushi-oneesan	240x16	top screen during scenes	needed	names as in glossary.tsv
+99	scene heading	gui_cell_drama01	7	くまたん と さるじぃ	Kuma-tan & Saru-jii	208x16	top screen during scenes	needed	names as in glossary.tsv
+100	scene heading	gui_cell_drama01	8	さるじぃ と ちび&ちょび	Saru-jii & Chibi & Chobi	240x16	top screen during scenes	needed	names as in glossary.tsv
+101	scene heading	gui_cell_drama01	9	まぐろう の ビデオレター	Maguro's Video Letter	224x16	top screen during scenes	needed	names as in glossary.tsv
+102	scene heading	gui_cell_drama01	10	くまたん	Kuma-tan	112x16	top screen during scenes	needed	names as in glossary.tsv
+103	scene heading	gui_cell_drama01	11	すもも	Sumomo	112x16	top screen during scenes	needed	names as in glossary.tsv
+104	title	gui_cell_title01	1	画面をタッチしてね!	Touch the screen!	about 190x20	title screen	needed	drawn into the picture: background behind it from sprite 0
+105	title	title01_mone (.ftx)	0	くまたんち	-	216x86 and white single letters	title screen, animated	leave	decided 2026-12-25: the logo stays Japanese
+106	photo mode	gui_01 (.ftx)	0	撮影	Shoot	24-48x12	photo mode	needed	button L
+107	photo mode	gui_01 (.ftx)	0	移動	Move	24-48x12	photo mode	needed	cross
+108	photo mode	gui_01 (.ftx)	0	解除	Exit	24-48x12	photo mode	needed	button R
+109	photo mode	gui_01 (.ftx)	0	でこぴん	Flick	24-48x12	photo mode	needed	button Y: flick on the forehead
+110	photo mode	gui_01 (.ftx)	0	なでなで	Pet	24-48x12	photo mode	needed	button X
+111	photo mode	gui_01 (.ftx)	0	残り ... 枚	... left	24-48x12	photo mode	needed	two pieces around a number
+112	photo mode	gui_01 (.ftx)	0	キープ	Keep	24-48x12	photo mode	needed	two sizes
+113	photo mode	gui_01 (.ftx)	0	ボタンで	to	24-48x12	photo mode	needed	"X ボタンでキープ" = X: Keep
+114	photo mode	gui_01 (.ftx)	0	フレーミング	Framing	24-48x12	photo mode	needed	two pieces フレー + ミング
+115	photo mode	gui_01 (.ftx)	0	シャッターチャンス	Timing	24-48x12	photo mode	needed	two pieces シャッター + チャンス
+116	logo	gui_01 (.ftx)	0	くまたんち	-	80x32	not seen yet	leave	decided 2026-12-25: the logo stays Japanese
+117	sign	gui_cell_title01, title_bg01, gui_cell_map01	0, 1; all; 0	にぎわい動物園	Lively Zoo	about 150x60, curved	title, home map	leave	zoo name decided, see glossary.tsv
+118	sign	nigi_bg01a-d		にぎわい動物園	Lively Zoo	264x30, curved	scenes at the gate	leave	zoo name decided, see glossary.tsv
+119	sign	boro_bg01a-d		おんぼろ どうぶつえん	Rundown Zoo	160x20	prologue	leave	zoo name decided, see glossary.tsv
+120	sign	boro_bg01a-d		改装工事のお知らせ (red), 入園時間 (?)	Closed for Repairs, Opening Hours	about 30x40	prologue	leave	posters, tiny; the second one can hardly be read
+121	sign	gallery_07, gallery_07_s, gallery_14, gallery_14_s		にぎわい動物園	Lively Zoo	large	gallery pictures	leave	zoo name decided, see glossary.tsv
+122	sign	ushi_bg01a-d, rabi_bg01a-d		にぎわいどうぶつえん	-	60x8	scenes	leave	stall in the distance, hardly readable
+123	object	ath05, k_ath03 (.ftx)	0; 4	熊注意	Beware of Bear	34x14, slanted	play gear: the bear	leave	yellow warning sign; two textures
+124	object	obj_010b, k_obj_010a (.ftx)	0; 2	かわや	WC	10x28, upright	Japanese-style toilet door	leave	old word for toilet; two textures (open and closed door)
+125	object	obj_140e (.ftx)	0	みかん (upside down)	-	40x14	shabby table: a crate standing on its head	leave	
+126	object	k_obj_080a (.ftx)	8	人生 ..., ライフ ...	-	about 30x8	advertisement on the TV	leave	rest not readable
+127	object	saru_bg02, saru_bg01a-d		生ビール, 猿, みかん; おんせん (?)	-	small	the monkey's home	leave	decoration
+128	object	gallery_01, gallery_05 (+ _s)		氷; すもも (name tag)	-	small	gallery pictures	leave	part of the illustrations
+129	logo	logo01_mone (.ftx)	1	アシナガおじさん	-	80x18, 82x18	not seen at start-up	leave	company logo, stays like the other company logos
+130	movie caption	op.mods		くまたん CV 留桜 良姫	Kumatan / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+131	movie caption	op.mods		さるじぃ CV チャオ 佐々木	Gramps Monkey / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+132	movie caption	op.mods		ねこくん CV 留桜 良姫	Neko-kun / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+133	movie caption	op.mods		うしのおねえさん CV 坂上 なち	Miss Cow / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+134	movie caption	op.mods		とらのおねえさん CV 留桜 良姫	Miss Tiger / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+135	movie caption	op.mods		らびたん CV μ1-a	Rabitan / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+136	movie caption	op.mods		すもも CV μ1-a	Sumomo / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+137	movie caption	op.mods		園長 CV チャオ 佐々木	Director / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+138	movie caption	op.mods		まぐろう CV 紫季 伊冬那	Maguro / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+139	movie caption	op.mods		ちび&ちょび CV 坂上 なち	Chibi & Chobi / CV: ...	about 85x35, moving	opening movie	leave	decided 2026-12-25: the movie stays as it is
+140	movie credits	op.mods		オープニングテーマ おいでよ くまたんち / 作詞 留桜 良姫 / 作・編曲 阿部 公弘 / 歌 留桜 良姫	Opening theme / Lyrics / Music and arrangement / Vocals	about 100x60	opening movie	leave	decided 2026-12-25: the movie stays as it is
+141	movie credits	op.mods		サウンド制作 ベイシスケイプ	Sound: Basiscape	about 100x60	opening movie	leave	decided 2026-12-25: the movie stays as it is
+142	movie credits	op.mods		ムービー制作 シガタケ	Movie: Shigatake	about 100x60	opening movie	leave	decided 2026-12-25: the movie stays as it is
+143	movie credits	op.mods		プロデューサー 高垣 信宏	Producer: ...	about 100x60	opening movie	leave	decided 2026-12-25: the movie stays as it is
+144	movie credits	op.mods		開発 ヴァニラウェア, アシナガおじさん / 制作 ディンプル	Developed by Vanillaware, Ashinaga Ojisan / Produced by Dimple	about 100x60	opening movie	leave	decided 2026-12-25: the movie stays as it is
+145	heading	gui_cell_parts01	9	OKEIKO	LESSONS	about 100x16	menus	needed	heading, Japanese word in Latin letters
+146	icon	gui_cell_parts01	14	REFORM	REMODEL	32x8	menus	optional	small icon, Japanese English
+147	icon	gui_cell_parts01	13	ATHLETIC	PLAY	32x8	menus	optional	small icon, Japanese English for play gear

@@ -1,0 +1,14 @@
+# the game itself and everything made from it: never upload
+Dump/
+Build/
+Original Files/
+Release/
+reference/
+*.nds
+*.sav
+*.SaveRAM
+*.xdelta
+*.zip
+
+__pycache__/
+*.pyc

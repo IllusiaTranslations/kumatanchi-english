@@ -1,0 +1,156 @@
+﻿Group	Japanese	English	Status	Lines	Pixels	Note
+Characters	くまたん	Kuma-tan	decided	780	52	the bear girl. The game's own status picture also writes KUMA-TAN. Speaks of herself by name
+Characters	らびたん	Rabi-tan	decided	91	46	rabbit girl, honorific kept like Kuma-tan
+Characters	ねこくん	Neko-kun	decided	75	53	black tomcat, a stray
+Characters	とらのおねえさん	Tora-oneesan	decided	24	78	tiger, star of the zoo; honorific kept. Tora = tiger, oneesan = big sister / young lady
+Characters	うしのおねえさん	Ushi-oneesan	decided	17	73	cow; honorific kept
+Characters	さるじぃ	Saru-jii	decided	62	38	old monkey, honorific kept (scene titles write さるじい); jii = grandpa
+Characters	ちび	Chibi	proposed	6	25	small monkey, always with Chobi
+Characters	ちょび	Chobi	proposed	6	30	small monkey, always with Chibi; heading: Chibi & Chobi
+Characters	すもも	Sumomo	decided	57	45	girl at the gift shop; the name means plum. Human: honorifics only for animals (decided 2026-12-25)
+Characters	まぐろう	Maguro	proposed	70	41	Kuma-tan's keeper at her old zoo; まぐろ = tuna, he wears a fish cap. Other choice: Magurou
+Characters	園長	Director	proposed	22	46	head of the zoo; 園長さん = the Director, when spoken to: Director
+Characters	飼育員	keeper	proposed	13	40	"not ""zookeeper"": the player's default name is Zookeeper, both can stand in one sentence"
+Characters	%1さん	%1	decided	10	61	the player, human: honorifics only for animals (decided 2026-12-25). The Director's %1くん likewise
+Forms of address	まぐろうさん	Maguro	decided	34	41	human: honorifics only for animals (decided 2026-12-25)
+Forms of address	すももさん	Sumomo	decided	16	45	human: honorifics only for animals (decided 2026-12-25); the Director's すもも君 likewise
+Forms of address	うしさん	Ushi-san	proposed	14	46	short form
+Forms of address	とらさん	Tora-san	proposed	6	51	short form
+Forms of address	おねえさん	Oneesan	proposed	167	48	"animals only, as a form of address for Tora-oneesan / Ushi-oneesan; ""the lady"" where strangers are meant"
+Forms of address	クマ公	Bear	proposed	7	26	Neko-kun's rough name for her, also くま公. Other choice: Kumakou
+Forms of address	うまたん	Uma-tan	proposed	1	46	"Ushi-oneesan gets the name wrong (uma = horse): ""Sorry, Uma-tan."" ""It's KU-MA!"""
+Forms of address	たいさ	Colonel	proposed	17	39	what Chibi & Chobi call Saru-jii; たいさどの = Colonel, sir
+Forms of address	モッコスさま	Lord Mokkosu	proposed	2	79	the doll Rabi-tan prays to; 大モッコス様 = the great Lord Mokkosu. Not an animal, so no -sama. Seems to be a joke about a notoriously ugly figure
+Places	おんぼろ動物園	Rundown Zoo	decided	8	74	"decided 2026-12-25; keeps the joke ""as you can see, pretty run-down"""
+Places	にぎわい動物園	Lively Zoo	decided	7	55	decided 2026-12-25
+Places	売店	gift shop	proposed	12	48	
+Places	温泉	hot spring	proposed	42	54	温泉イベント = Hot Spring (title of 36 scenes); 温泉チケット = Hot Spring Ticket
+Places	モーモー星	Planet Moo-Moo	proposed	6	88	Ushi-oneesan's alleged home
+Game	くまたんち	Kumatanchi	decided	5	62	title logo stays Japanese; in text: Kumatanchi (= Kuma-tan's place)
+Game	くまたんショー	Kuma-tan Show	proposed	11	85	button: 85 pixels, just fits the 96-pixel frame with small letters; tag (64 pixels): Show
+Game	くまたんフィーバー	Kuma-tan Fever	proposed	5	88	くまフィーバー = Kuma Fever
+Game	おけいこ	Lesson	proposed	27	39	menu: Lessons. The heading OKEIKO in Latin letters becomes LESSONS
+Game	おけいこ道具	Props	proposed	3	32	things for lessons and shows
+Game	芸	act	proposed	51	18	芸のレベル = act level (0-3); 芸アイテム = prop
+Game	パワー	Power	proposed	73	35	kind of act and furniture bonus
+Game	テクニック	Technique	proposed	71	56	kind of act and furniture bonus; short: Tech
+Game	ミュージック	Music	proposed	77	30	kind of act and furniture bonus
+Game	シュール	Surreal	proposed	52	39	kind of act and furniture bonus. Other choice: Oddball
+Game	環境	Comfort	proposed	138	45	raised by furniture and play gear. Other choice: Environment (long)
+Game	難易度	Difficulty	proposed	25	48	低 / 中 / 高 = Low / Medium / High; ※パワー系 = Power act
+Game	人気	popularity	proposed	55	53	人気がアップ! = Popularity up!
+Game	お客さん	visitors	proposed	23	38	お客さんが 人来ました! is glued together around a number
+Game	収入	income	proposed	2	38	収入は 円です! is glued together around a number: ¥ has to go in front
+Game	円	¥	decided	5	8	¥1200
+Game	やる気	motivation	proposed	28	54	
+Game	評価	rating	proposed	8	31	how Kuma-tan sees the keeper
+Game	気分	mood	proposed	14	30	
+Game	空腹度	Hunger	proposed	1	39	
+Game	なでなで	petting	proposed	8	37	button: Pet; reward
+Game	デコピン	forehead flick	proposed	8	78	button: Flick; scolding
+Game	なまいき	bratty	decided	4	40	a mood: disobeys. Scold her then
+Game	ワガママ	being spoiled	proposed	1	71	
+Game	サボる	slack off	proposed	6	50	サボられました!!! = She skipped it!!!
+Game	飽きる	get bored	proposed	6	55	visitors tire of an act
+Game	お風呂	bath	proposed	5	24	
+Game	おでかけ	outing	proposed	2	32	おでかけの時間です = Time for an outing
+Game	ドラマ	Drama	proposed	4	37	the story scenes; the picture says DRAMA already
+Game	くまのつづら	Keepsake Chest	proposed	2	91	extras menu: scenes and wallpapers seen so far; つづら = wicker chest
+Game	壁紙ギャラリー	Wallpaper Gallery	proposed	2	97	21 pictures by guest artists
+Game	キープ	Keep	proposed	3	29	protect a photo
+Game	イメージチェンジ	Makeover	proposed	1	55	button イメチェン
+Game	リフォーム	Remodel	proposed	3	47	walls and floors. The small icon says REFORM: better REMODEL
+Game	家具	furniture	proposed	19	46	
+Game	遊具	playground gear	decided	11	52	swing, slide ... The icon says ATHLETIC. Other choice: playground
+Game	食べ物	food	proposed	12	26	
+Game	称号	Title	proposed	0	23	line in the profile; the titles themselves have not been found yet
+Game	プロローグ	Prologue	proposed	2	48	
+Game	エピローグ	Epilogue	proposed	2	45	
+Game	ビデオレター	Video Letter	proposed	2	69	Maguro's messages
+Furniture styles	貧乏	Shabby	proposed	20	40	names are built as style + piece: 貧乏ベッド = Shabby Bed
+Furniture styles	和風	Japanese	proposed	25	53	
+Furniture styles	洋風	Western	proposed	23	46	
+Furniture styles	高級	Luxury	proposed	37	37	also 高級くまフード = Luxury Bear Food
+Furniture styles	ファンシー	Cute	proposed	20	25	means cute and girly here, not elegant
+Furniture styles	民族	Folk	proposed	21	23	Other choices: Tribal, Ethnic
+Furniture styles	未来	Future	proposed	30	35	
+Furniture	ドア	Door	proposed	17	28	
+Furniture	窓	Window	proposed	14	42	
+Furniture	ベッド	Bed	proposed	11	21	also 布団 = Futon
+Furniture	タンス	Dresser	proposed	12	45	
+Furniture	姿見	Mirror	proposed	11	33	
+Furniture	洗面台	Sink	decided	15	60	
+Furniture	本棚	Bookshelf	proposed	13	54	
+Furniture	照明	Room Light	proposed	11	64	ファンシーライト = Cute Light
+Furniture	スタンドライト	Floor Lamp	proposed	8	62	
+Furniture	ソファー	Sofa	proposed	12	26	座布団 = Floor Cushion
+Furniture	テーブル	Table	proposed	13	31	
+Furniture	じゅうたん	Rug	proposed	14	21	
+Furniture	カレンダー	Calendar	proposed	15	49	
+Furniture	ポスター	Poster	proposed	19	36	
+Furniture	時計	Clock	proposed	16	31	
+Furniture	テレビ	TV	proposed	100	16	
+Furniture	ラジカセ	Boombox	proposed	12	51	
+Furniture	トイレ	Toilet	proposed	16	30	
+Furniture	壁	Wall	proposed	13	22	
+Furniture	床	Floor	proposed	8	28	
+Items	くまフード	Bear Food	proposed	9	58	安いくまフード = Cheap Bear Food
+Items	ハチミツ	Honey	proposed	21	34	her favourite; ハチミツ酒 = Honey Mead (without alcohol, the description says so)
+Items	シャケ	Salmon	proposed	5	38	
+Items	タイヤキ	Taiyaki	proposed	2	39	fish-shaped cake; the description explains it
+Items	三色だんご	Three-Color Dango	proposed	1	107	
+Items	ハバネロ	Habanero	proposed	4	54	ハバネロケーキ, ハバネロキャンディ; nod to the developers' earlier character Habanero-tan
+Items	ナップル	Napple	proposed	3	38	"""a valkyrie might like it"": fruit from Odin Sphere"
+Items	骨付きステーキ	T-Bone Steak	proposed	3	76	
+Items	ケンダマ	Kendama	proposed	2	51	
+Items	皿回し	Plate Spinning	proposed	2	74	
+Items	マジックハット	Magic Hat	proposed	1	55	
+Items	シャボン玉	Soap Bubbles	proposed	3	74	
+Items	リコーダー	Recorder	proposed	3	53	
+Items	けんばんハーモニカ	Melodica	proposed	2	48	
+TV shows	キャットマン	Catman	proposed	6	41	dark hero: Batman
+TV shows	グングニル	Gungnir	proposed	6	41	
+TV shows	ふたりはポリクマ	Pretty Kuma	decided	5	63	"sounds like the anime ""Futari wa Pretty Cure"""
+TV shows	どこまでいっしょ	Together Anywhere	proposed	6	110	with トロロ and クロロ (Tororo and Kuroro): the Sony cats Toro and Kuro
+TV shows	フラフラミュージックプアー	Wobbly Music Un-Fair	proposed	6	118	guess: a pun on the TV show Music Fair
+TV shows	げきからむすめ	Super Spicy Girl	proposed	2	87	
+TV shows	ラーメンくいだおれ	Ramen Blowout	proposed	6	83	
+TV shows	クマじまん	Bear Talent Show	proposed	6	97	"みんなのクマじまん: like the TV talent show ""Nodo Jiman"""
+Speech	くま～	kuma	decided	333	29	"Kuma-tan's sentence ending (360 of 2371 scene lines, 798 of 1556 thoughts; hear it in Build/sample01.nds). Decided 2026-12-25: keep ""kuma"" in roughly two of three lines that have it, drop it where it sounds forced (""That's lonely, kuma...""). She talks like a small child, simple words, says her own name"
+Speech	ですわ	(haughty)	proposed	209		"Rabi-tan: a little lady, ""Ohohoho!"", formal and condescending; うさうさ = usa usa"
+Speech	にゃ	nya	proposed	217	19	"Neko-kun: cool and rough; ""nya"" slips out when he is excited. Other choice: meow"
+Speech	アカン	(Kansai)	proposed	9		Tora-oneesan: Osaka dialect. Proposal: warm, blunt, very colloquial, no phonetic accent
+Speech	かモ～	moo	proposed	27	23	"Ushi-oneesan: dreamy and slow with ""moo"" in it (""Nice to moo-t you~""). Mutters coarsely when she thinks nobody hears"
+Speech	じゃ	(old man)	proposed	465		Saru-jii: old soldier, big words; うきっ = Ook! / Eek!
+Speech	ギョギョ	Holy mackerel!	proposed	3	80	Maguro: easy-going joker; the exclamation is a fish pun
+Speech	であります	(soldier)	proposed	18		"Chibi & Chobi: little soldiers, ""Sir, yes, sir!"""
+Speech	くださいね♪	(shop girl)	proposed	13		Sumomo: friendly and polite; explains the game
+Speech	のぅ	(grandfather)	proposed	32		Director: kind, forgetful
+Speech	ジュルリ	*drool*	proposed	9	36	Kuma-tan thinks of food
+Gallery artists	島田フミカネ	Humikane Shimada	proposed	1	101	
+Gallery artists	サラダアブラ	Salad Abura	check	1	68	reading of the name to be looked up
+Gallery artists	ボマーン	Bomaan	check	1	43	reading of the name to be looked up
+Gallery artists	江草天仁	Takahito Ekusa	proposed	1	70	reading えくさ たかひと found in Mangapedia
+Gallery artists	今泉昭彦	Akihiko Imaizumi	check	1	87	reading of the name to be looked up
+Gallery artists	兎塚エイジ	Eiji Usatsuka	proposed	1	70	
+Gallery artists	千葉サドル	Sadoru Chiba	proposed	1	73	
+Gallery artists	Ｓａｙａ	Saya	proposed	1	27	
+Gallery artists	濱元隆輔	Ryusuke Hamamoto	proposed	1	108	reading confirmed (Ehon Navi)
+Gallery artists	Ｅｉｎ	Ein	proposed	1	15	
+Gallery artists	ＫＥＩ	KEI	proposed	1	17	
+Gallery artists	石川ヒデキ	Hideki Ishikawa	proposed	1	83	
+Gallery artists	竹本泉	Izumi Takemoto	proposed	1	85	
+Gallery artists	ぽよよんろっく	Poyoyon Rock	proposed	1	79	
+Gallery artists	日向悠二	Yuji Himukai	proposed	1	58	character designer of Etrian Odyssey
+Gallery artists	原田たけひと	Takehito Harada	proposed	1	93	
+Gallery artists	ヒライユキオ	Yukio Hirai	proposed	1	58	
+Gallery artists	菅野拾弐	Juni Kanno	check	1	58	reading of the name to be looked up
+Gallery artists	いけ	Ike	proposed	104	16	
+Gallery artists	神谷盛治	George Kamitani	proposed	1	91	
+Gallery artists	前納浩一	Kouichi Maenou	proposed	1	84	spelling as on MobyGames
+Characters	タヌキ	tanuki	decided			not raccoon: Neko-kun calls her a canine
+Game	うれしい	Thrilled	decided			best mood (Happy = the normal one)
+Items	サンドバッグ	Punching Bag	decided			
+Items	プリン	Custard Pudding	decided			
+Speech	ツンデレ	tsundere	decided			Japanese terms the audience knows stay: NEET, seiza, mochi, daifuku, gap moe
+Furniture styles	洋風 (2)	Western	decided			user kept it, not European
