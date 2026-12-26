@@ -8,14 +8,14 @@
 
 by **Illusia Translations**
 
-[**⬇ Download the patch**](../../releases/latest) · [How to apply it](#how-to-apply-the-patch) · [Edit the translation](EDITING.md)
+[**⬇ Download the patch**](https://github.com/IllusiaTranslations/kumatanchi-english/releases/latest) · [How to apply it](#how-to-apply-the-patch) · [Edit the translation](EDITING.md)
 
 <img src="images/title.png" alt="Title screen" width="256">
 
 </div>
 
 > [!IMPORTANT]
-> **This is a machine translation, made with extensive use of AI.** AI was used for the text, the redrawn graphics and the tools. There may be mistranslations, awkward lines or bugs that nobody has noticed yet. **We would appreciate any corrections or bug reports:** please [open an issue](../../issues), with a screenshot if you can.
+> **This is a machine translation, made with extensive use of AI.** AI was used for the text, the redrawn graphics and the tools. There may be mistranslations, awkward lines or bugs that nobody has noticed yet. **We would appreciate any corrections or bug reports:** please [open an issue](https://github.com/IllusiaTranslations/kumatanchi-english/issues), with a screenshot if you can.
 
 ## About the game
 
@@ -64,7 +64,7 @@ Left in Japanese on purpose: the title logo, the opening movie, signs and poster
 
 You need your own copy of the original Japanese game. No game files are included here.
 
-1. Download the zip from the [**Releases**](../../releases/latest) page and unpack it.
+1. Download the zip from the [**Releases**](https://github.com/IllusiaTranslations/kumatanchi-english/releases/latest) page and unpack it.
 2. Open an xdelta patcher, such as Delta Patcher (Windows) or Rom Patcher JS (in the browser).
 3. Choose your original ROM and `Kumatanchi (English v1.0).xdelta`, apply, and save the result as a new file.
 
